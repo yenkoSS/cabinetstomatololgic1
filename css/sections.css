@@ -1,0 +1,25 @@
+section {
+  padding: 12rem 0;
+  scroll-margin-top: 10rem;
+}
+
+.section-scroll-margin-top {
+  scroll-margin-top: 14rem;
+}
+
+.container {
+  padding-right: 2rem;
+  padding-left: 2rem;
+}
+
+.container-fluid {
+  padding: 0;
+}
+
+.subsection {
+  padding: 0;
+}
+
+footer {
+  background: linear-gradient(to bottom, var(--color-primary), var(--color-primary-light));
+}

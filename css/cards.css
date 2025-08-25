@@ -1,0 +1,48 @@
+@media screen and (min-width: 1200px) {
+  .card-whyus:hover {
+    background-color: var(--color-primary);
+  }
+
+  .card-whyus:hover h2 {
+    color: white !important;
+  }
+
+  .card-whyus:hover p {
+    color: white !important;
+  }
+
+  .card-whyus:hover .icon-whyus {
+    fill: white;
+  }
+
+  .card-services:hover {
+    background-color: var(--color-primary);
+    transition: 200ms ease;
+  }
+
+  .card-services:hover p {
+    color: white;
+  }
+
+  .card-services:hover h3 {
+    color: white !important;
+  }
+
+  .card-services:hover .icon-card-services {
+    fill: white;
+  }
+
+  .card-services:hover a {
+    background-color: white !important;
+    color: var(--color-primary) !important;
+  }
+
+  .card-faq:hover {
+    background-color: var(--color-primary) !important;
+    transform: translateX(4px);
+  }
+
+  .card-faq:hover p {
+    color: white !important;
+  }
+}

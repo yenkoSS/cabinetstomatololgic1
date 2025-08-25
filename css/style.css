@@ -1,0 +1,41 @@
+/* ----- Variables ----- */
+
+:root {
+  --color-primary: #000a5b;
+  --color-primary-light: #0e1b80;
+  --color-secondary: #4a7cd2;
+  --color-secondary-light: #00b3d3;
+  --color-dark-grey: #333333;
+  --color-light-grey: #3f3f3f;
+  --color-ultra-light-grey: rgb(138, 138, 138);
+  --font-heading-primary: "Urbanist";
+  --font-heading-secondary: "Inter";
+  --font-buttons: "Inter";
+  --font-body: "Inter";
+}
+
+/* ----- Global CSS ----- */
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 55%;
+  font-family: var(--font-body), sans-serif;
+  overflow-x: hidden;
+}
+
+@media screen and (min-width: 1200px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+
+body {
+  overflow-x: hidden;
+}
