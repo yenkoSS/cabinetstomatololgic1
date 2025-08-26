@@ -1,10 +1,10 @@
 section {
-  padding: 8rem 0;
-  scroll-margin-top: 12rem;
+  padding: 12rem 0;
+  scroll-margin-top: 10rem;
 }
 
 .section-scroll-margin-top {
-  scroll-margin-top: 18rem !important;
+  scroll-margin-top: 14rem;
 }
 
 .container {
@@ -16,27 +16,10 @@ section {
   padding: 0;
 }
 
-.section-whyus {
-  margin-top: 0;
-  padding: 8rem 0 0 0 !important;
-}
-
-@media screen and (min-width: 992px) {
-  .section-whyus {
-    margin-top: -100px;
-    padding: 0 !important;
-  }
-}
-
 .subsection {
   padding: 0;
 }
 
-.section-faq {
-  padding-top: 0;
-  scroll-margin-top: 22rem !important;
-}
-
 footer {
-  background: linear-gradient(to bottom, var(--color-secondary), var(--color-secondary-light));
+  background: linear-gradient(to bottom, var(--color-primary), var(--color-primary-light));
 }

@@ -1,18 +1,17 @@
 /* ----- Variables ----- */
 
 :root {
-  --color-primary: #640d5f;
-  --color-primary-light: #6d2469;
-  --color-secondary: #0d1164;
-  --color-secondary-light: #204479;
-  --color-secondary-ultra-light: #5096ff;
+  --color-primary: #000a5b;
+  --color-primary-light: #0e1b80;
+  --color-secondary: #4a7cd2;
+  --color-secondary-light: #00b3d3;
   --color-dark-grey: #333333;
   --color-light-grey: #3f3f3f;
   --color-ultra-light-grey: rgb(138, 138, 138);
-  --font-heading-primary: "Mulish";
-  --font-heading-secondary: "Mulish";
-  --font-buttons: "Roboto";
-  --font-body: "Roboto";
+  --font-heading-primary: "Urbanist";
+  --font-heading-secondary: "Inter";
+  --font-buttons: "Inter";
+  --font-body: "Inter";
 }
 
 /* ----- Global CSS ----- */
